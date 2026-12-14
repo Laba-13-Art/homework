@@ -1,0 +1,73 @@
+<!doctype html>
+<html class="page" lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./css/index.css" />
+		<link
+			rel="shortcout icon"
+			href="./icons/title-favicon.svg"
+			type="image/x-icon"
+		/>
+		<script defer src="./js/index.js" type="module"></script>
+		<title>PULSE</title>
+	</head>
+	<body class="page__body">
+		<header class="header">
+			<div class="container header__container">
+				<a class="header__logo" href="#">
+					<img class="logo__img" src="./icons/logo.svg" alt="logo-pulse" />
+				</a>
+				<nav class="menu header__menu" id="header-menu" aria-label="navigaton">
+					<ul class="menu__list">
+						<li class="menu__item">
+							<a class="menu__link" href=""> home </a>
+						</li>
+						<li class="menu__item">
+							<a class="menu__link" href=""> catalogs </a>
+						</li>
+						<li class="menu__item">
+							<a class="menu__link" href=""> blog </a>
+						</li>
+						<li class="menu__item">
+							<a class="menu__link" href=""> collections </a>
+						</li>
+						<li class="menu__item">
+							<a class="menu__link" href=""> contact us </a>
+						</li>
+					</ul>
+				</nav>
+				<div class="header__actions-btn">
+					<button class="header__icon-btn" type="button" aria-label="cart">
+						<svg class="header__icon-cart">
+							<use class="btn" href="./icons/sprite.svg#cart"></use>
+						</svg>
+					</button>
+					<button class="header__icon-btn" type="button" aria-label="search">
+						<svg class="header__icon-search">
+							<use class="btn" href="./icons/sprite.svg#search"></use>
+						</svg>
+					</button>
+					<button
+						class="burger header__icon-btn"
+						type="button"
+						aria-label="open menu"
+						aria-expanded="false"
+						aria-controls="header__menu"
+					>
+						<svg class="header__icon-burger">
+							<use
+								class="burger__icon-menu"
+								href="./icons/sprite.svg#menu-burger"
+							></use>
+							<use
+								class="burger__icon-cross"
+								href="./icons/sprite.svg#menu-cross"
+							></use>
+						</svg>
+					</button>
+				</div>
+			</div>
+		</header>
+	</body>
+</html>

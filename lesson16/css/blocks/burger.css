@@ -1,0 +1,31 @@
+@media (width > 768px) {
+	.burger {
+		display: none;
+	}
+}
+
+@media (width <= 768px) {
+	.burger {
+		position: relative;
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		z-index: var(--layer-3);
+	}
+}
+
+.header__icon-burger {
+	margin-top: clamp(1px, 3.81vw, 3px);
+	width: clamp(20px, 1.7vw, 29px);
+	height: clamp(20px, 1.7vw, 29px);
+}
+
+.burger__icon-menu,
+.burger--open .burger__icon-cross {
+	display: block;
+}
+
+.burger__icon-cross,
+.burger--open .burger__icon-menu {
+	display: none;
+}
