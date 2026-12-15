@@ -24,12 +24,12 @@
 }
 
 .logo__img {
-	width: clamp(140px, 11.61vw, 198px);
+	width: clamp(140px, 15.61vw, 198px);
 }
 
 .header__actions-btn {
 	display: flex;
-	gap: clamp(8px, 1.5vw, 36px);
+	gap: clamp(8px, 1.9vw, 36px);
 }
 
 .header__icon-btn {
@@ -39,14 +39,14 @@
 }
 
 .header__icon-cart {
-	width: clamp(28px, 2.22vw, 38px);
-	height: clamp(21px, 1.93vw, 33px);
+	width: clamp(28px, 2.7vw, 38px);
+	height: clamp(21px, 2.4vw, 33px);
 }
 
 .header__icon-search {
 	margin-top: clamp(1px, 3.81vw, 2px);
-	width: clamp(20px, 1.7vw, 29px);
-	height: clamp(20px, 1.7vw, 29px);
+	width: clamp(20px, 2vw, 29px);
+	height: clamp(20px, 2vw, 29px);
 }
 
 .header__icon-btn {
@@ -57,8 +57,8 @@
 	content: "";
 	position: absolute;
 	top: 50%;
-	width: clamp(27px, 2.35vw, 40px);
-	height: clamp(27px, 2.35vw, 40px);
+	width: clamp(27px, 2.8vw, 40px);
+	height: clamp(27px, 2.8vw, 40px);
 	border-radius: 50%;
 	background-color: var(--accent-color);
 	transform: translate(0%, -50%) scale(0.8);

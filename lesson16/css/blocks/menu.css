@@ -42,8 +42,8 @@
 	display: flex;
 	font-family: var(--second-family);
 	font-weight: 500;
-	font-size: clamp(16px, 1.29vw, 22px);
-	gap: clamp(12px, 1.29vw, 50px);
+	font-size: clamp(16px, 1.7vw, 22px);
+	gap: clamp(12px, 2.5vw, 50px);
 	text-transform: uppercase;
 }
 
@@ -66,8 +66,8 @@
 	position: absolute;
 	top: 50%;
 	left: 5%;
-	width: clamp(27px, 2.35vw, 40px);
-	height: clamp(27px, 2.35vw, 40px);
+	width: clamp(27px, 2.8vw, 40px);
+	height: clamp(27px, 2.8vw, 40px);
 	border-radius: 50%;
 	background-color: var(--accent-color);
 	transform: translate(0%, -50%) scale(0.8);
