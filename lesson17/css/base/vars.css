@@ -1,0 +1,22 @@
+:root {
+	/*fonts*/
+	--font-family: "Oswald", sans-serif;
+	--second-family: "Archivo", sans-serif;
+
+	/*colors*/
+	--main-color: #fff;
+	--bg-color: #141414;
+	--accent-color: #f47521;
+	--secondary-color: #979797;
+	/*container*/
+
+	/* transtion */
+	--trnsition-time: 0.2s;
+
+	/* layers */
+	--layer-1: 1;
+	--layer-2: 2;
+	--layer-3: 3;
+	--layer-4: 4;
+	--layer-5: 5;
+}
